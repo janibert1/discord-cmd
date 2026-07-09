@@ -1,0 +1,10 @@
+name: DiscordCmd
+version: 1.0
+main: nl.jdries.discordcmd.DiscordCmd
+api-version: "26.1.1"
+description: Adds /discord command that links to the Horizons SMP Discord server
+commands:
+  discord:
+    description: Get the Discord invite link
+    usage: /discord
+    permission: ""
